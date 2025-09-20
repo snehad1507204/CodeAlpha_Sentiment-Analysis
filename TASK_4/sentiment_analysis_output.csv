@@ -1,0 +1,21 @@
+review_text,source,Sentiment,Emotion
+"This laptop is amazing, great performance and fast!",Amazon,positive,joy
+"The battery life is terrible, drains quickly.",Amazon,negative,sadness
+"Neutral product, nothing special about it.",Social Media,positive,sadness
+"I love the design, it's sleek and modern.",Amazon,positive,joy
+"The customer service was awful, very disappointed.",News,negative,anger
+"Excellent value for money, highly recommend.",Amazon,positive,joy
+"The screen quality is poor, pixels are visible.",Amazon,negative,sadness
+"It's okay, does the job but not outstanding.",Social Media,positive,anger
+"Best purchase ever, exceeded my expectations!",Amazon,positive,joy
+"Delivery was delayed, not happy with the service.",Amazon,negative,anger
+"Superb build quality, feels premium.",Amazon,positive,joy
+Overpriced for the features provided.,Social Media,neutral,neutral
+Works fine for basic tasks.,News,positive,neutral
+Incredible speed and responsiveness.,Amazon,positive,neutral
+"Too noisy, fan is loud during use.",Amazon,neutral,neutral
+Decent camera for video calls.,Social Media,positive,neutral
+"Software crashes frequently, frustrating.",Amazon,negative,sadness
+"Great for gaming, smooth experience.",Amazon,positive,joy
+"Average product, meets expectations.",News,negative,neutral
+"Highly innovative features, love it!",Amazon,positive,joy
